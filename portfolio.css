@@ -1,0 +1,157 @@
+body {
+    background-image: url(./denim.webp);
+    background-repeat: repeat;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+
+
+}
+
+.flex-box-heading {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.flex-box-item {
+    font-weight: 900;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-style: normal;
+    color: black
+}
+
+.portfolio-header {
+    color: black;
+    font-style: normal;
+    text-align: center;
+    font-weight: 1000px;
+    font-size: 70px;
+    margin-top: 80px;
+}
+
+.experience {
+    color: black;
+    font-style: normal;
+    text-align: center;
+    font-weight: 800;
+    font-size: 20px;
+}
+
+.profile-img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 20px;
+    display: block;
+}
+
+.about-me {
+    color: black;
+    font-style: normal;
+    text-align: center;
+    font-weight: 800;
+    font-size: 20px;
+    text-align: left;
+}
+
+.about-me-text {
+    color: black;
+    font-style: normal;
+    text-align: center;
+    font-weight: 800;
+    font-size: 20px;
+}
+
+
+.project {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.project-container {
+    display: grid;
+    gap: 25px;
+    max-width: 1200px;
+}
+
+.project-box {
+    border-radius: 50px;
+}
+
+.my-projects {
+    color: black;
+    font-style: normal;
+    text-align: center;
+    font-weight: 800;
+    font-size: 100px;
+    margin-top: 100px;
+}
+
+.projects-container {
+    text-align: center;
+    display: flex;
+    gap: 20px;
+    color: black;
+    justify-items: left;
+    text-align: left;
+    font-size: 10px;
+}
+
+.project-box {
+    font-weight: 300;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 10px;
+    color: black;
+}
+
+img {
+    height: 100px;
+    width: 100px;
+    justify-content: left;
+}
+.contact{
+    background-color: #281a2b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    font-family: Georgia,  serif;
+}
+
+.footer{
+    background-color: #30091d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    font-family: Georgia,  serif;
+}
+
+.footer a{
+    color: #fffacd;
+    text-decoration: none;
+    margin:5px;
+}
+  
+
+@media(max-width: 1027px) {
+    .about-me-text {
+        text-align: center;
+        body{
+            background-color:goldenrod;
+        }
+    }
+
+}
+
+@media(max-width: 768px) {
+    .about-me-text {
+        text-align: center;
+        body{
+            background-color: darkgrey;
+        }
+    }
+
+}
